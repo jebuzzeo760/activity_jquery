@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="resources/jquery.4.0.0.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Jason Buzzeo 03.15.26 -->
+     <h1>Common Uses of jQuery</h1>
+     <p id="findings">jQuery is a simple yet powerful library that allows web developers to create feature rich websites using pre defined java functions. Using jQuery, developers have the ability to directly manipulate the Document Object Model (DOM), handle events in real time, or create eye catching effects and animations. jQuery even simplifies AJAX calls, allowing webpages to send and recieve data from the server in order to update page content with the need for a full page reload. </p>
+    <a href="https://jqueryvalidation.org/">jQuery Validation Plugin</a>
+
+    <form id="contact">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br />
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required><br />
+        <label for="msg">Message</label>
+        <input type="text" id="msg" name="msg" required><br />
+        <button type="submit">Send</button>
+    </form>
+</body>
+
+<script>
+$(document).ready(function(){
+  $("#findings").css("color", "orange");
+});
+
+$(document).ready(function() {
+    $("#contact").validate({
+        submitHandler: function(form) {
+            form.submit();
+        }
+    });
+});
+</script>
+</html>
